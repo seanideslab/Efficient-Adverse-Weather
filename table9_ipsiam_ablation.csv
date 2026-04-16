@@ -1,0 +1,11 @@
+config_id,beta,gamma,val_psnr_db,val_miou_pct,convergence_stability_observation
+GS-1,0.0,0.0,24.15,46.2,"Stable, but outputs exhibit over-smoothing"
+GS-2,0.1,0.0,24.8,47.4,Stable
+GS-3,0.1,0.05,25.15,48.0,Stable
+GS-4,0.1,0.1,25.45,48.5,Minor oscillations in later epochs
+GS-5,0.2,0.0,25.6,48.9,Stable
+GS-6,0.2,0.05,26.21,49.8,Highly Stable; optimal balance achieved
+GS-7,0.2,0.1,25.8,49.1,Moderate gradient oscillations
+GS-8,0.2,0.15,24.9,47.2,High-frequency noise amplification
+GS-9,0.3,0.05,25.1,48.3,Gradient spikes observed
+GS-10,0.3,0.1,24.05,45.9,Early divergent behavior

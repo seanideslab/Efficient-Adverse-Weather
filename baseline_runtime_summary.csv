@@ -1,0 +1,8 @@
+stage,latency_contribution_ms,notes_and_assumptions
+Pre-processing,4.5,Host-side scaling and normalization
+Restoration (MW-DSNet),35.1,Measured FP16 TensorRT engine (p95)
+Segmentation (BiSeNetV2),12.5,SOTA real-time benchmark on Orin Nano
+Sync / Buffer Transfer,2.5,Managed via Zero-Copy or NVMM buffers
+Post-processing,6.8,Mask overlay and result parsing
+Total Perception Pipeline,61.4,Cumulative P95 Latency
+Estimated FPS,16.3,End-to-end 720p Streaming

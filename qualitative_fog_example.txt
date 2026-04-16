@@ -1,0 +1,8 @@
+kernel_name,dram__bytes_read.sum,dram__bytes_write.sum
+encoder_conv_ampere_fp16_s16816,120000000,35000000
+decoder_conv_ampere_fp16_s16816,98000000,29000000
+ipsiam_elementwise_kernel,55000000,12000000
+fusion_pointwise_kernel,46000000,13000000
+resize_nearest_kernel,43000000,14000000
+copy_kernel_nchw,27000000,9000000
+relu_silu_kernel,11000000,3000000

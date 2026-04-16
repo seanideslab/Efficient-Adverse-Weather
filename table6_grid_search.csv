@@ -1,0 +1,5 @@
+model,status,fps_fp16,gflops_720p,params_m,dram_traffic_mb_per_frame,arch_type,p50_latency_ms,p95_latency_ms,jitter95_ms,energy_per_frame_j
+AOD-Net,Measured,145.0,2.4,0.02,45,CNN,6.2,6.9,0.4,0.079
+FFA-Net,Measured,9.5,285.0,4.6,1850,Dense CNN,98.5,105.2,3.2,1.558
+TransWeather,Measured,17.8,195.0,36.9,2100,Transformer,52.4,56.4,2.1,0.843
+MW-DSNet (Ours),Measured,30.0,42.5,1.85,650,Dual-Stream,33.2,35.1,0.8,0.483

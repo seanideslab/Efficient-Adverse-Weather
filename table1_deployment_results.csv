@@ -1,0 +1,63 @@
+project:
+  name: mw-dsnet-repro
+  description: deployment/evaluation reproducibility pack for MW-DSNet
+
+hardware:
+  platform: Jetson Orin Nano 8GB
+  power_mode_w: 15
+  peak_bandwidth_gbps: 68
+  peak_fp16_tflops: 17
+
+software:
+  jetson_linux: "36.2"
+  cuda: "11.4"
+  tensorrt: "8.6"
+  pytorch: "2.1.0"
+  python: "3.8"
+  onnx_opset: 13
+
+model:
+  input_name: input
+  input_shape: [1, 3, 720, 1280]
+  precision: fp16
+  allow_int8: true
+  calibration_cache: calib.cache
+
+builder:
+  workspace_mib: 4096
+  optimization_level: 3
+  tactic_sources:
+    - CUBLAS
+    - CUBLAS_LT
+    - CUDNN
+
+benchmark:
+  warmup_frames: 100
+  measure_frames: 300
+  batch_size: 1
+  latency_unit: ms
+  report_metrics:
+    - fps
+    - p50
+    - p95
+    - jitter95
+    - energy_per_frame_j
+  estimated_power_w: 14.49
+
+profiling:
+  dram_read_metric: dram__bytes_read.sum
+  dram_write_metric: dram__bytes_write.sum
+  topk_kernel_groups: 5
+
+evaluation:
+  restoration_metrics:
+    - psnr
+    - ssim
+  segmentation_metrics:
+    - miou
+  num_segmentation_classes: 19
+
+paths:
+  artifacts_dir: artifacts
+  results_dir: results
+  logs_dir: logs

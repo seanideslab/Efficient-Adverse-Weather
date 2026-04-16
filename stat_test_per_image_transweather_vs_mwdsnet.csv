@@ -1,0 +1,7 @@
+rank,kernel_group,representative_kernels,module_mapping,dram_mb_per_frame,share_pct,cumulative_pct
+1,Conv/GEMM,ampere_fp16_s16816,Encoder/Decoder,312.0,48.0,48.0
+2,Pointwise,elementwise_kernel,IP-SIAM / Fusion,143.0,22.0,70.0
+3,Resize/Interpolate,resize_nearest_kernel,Decoder (Upsample),97.5,15.0,85.0
+4,Reformat/Layout,copy_kernel / nchw,Stream Interface,58.5,9.0,94.0
+5,Activation/Norm,relu / silu_kernel,All stages,26.0,4.0,98.0
+-,Others,-,-,13.0,2.0,100.0

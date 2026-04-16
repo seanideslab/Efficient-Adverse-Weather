@@ -1,0 +1,6 @@
+module,dram_baseline_transweather_mb_frame,dram_mwdsnet_mb_frame,share_baseline_pct,share_ours_pct,reduction_x
+Encoder,520.0,240.5,24.8,37.0,2.16
+Decoder,480.0,201.5,22.8,31.0,2.38
+Attention,840.0,97.5,40.0,15.0,8.61
+Fusion,260.0,110.5,12.4,17.0,2.35
+Total,2100.0,650.0,100.0,100.0,3.23

@@ -1,0 +1,5 @@
+lambda,setting,psnr_db,miou_pct
+0.0,Baseline,24.5,41.5
+0.5,,25.1,43.2
+1.0,Default,26.21,45.1
+1.5,,25.4,43.9
